@@ -1,76 +1,80 @@
 # shapak-si-skills
 
+[English](README.md) | [Bahasa Indonesia](README.id.md)
+
 **From a raw idea to a proper project, even if you know nothing about
-Sistem Informasi (Information Systems) or design.**
+Information Systems or design.**
 
-Skill asisten all-in-one berbasis materi S1 Sistem Informasi UNTAD
-semester 1–3. Skill ini jadi orkestratornya: AI mewawancarai kebutuhanmu,
-menyusun rancangan Sistem Informasi yang detail (BPMN, ERD, DFD, FURPS+,
-keamanan, tata kelola), lalu kalau kamu mau, lanjut membangun hasil
-jadinya dan me-review-nya.
+An all-in-one assistant skill based on semester 1–3 material from the
+Information Systems undergraduate program at Universitas Tadulako
+(UNTAD), Indonesia. This skill is the orchestrator: the AI interviews
+you about your needs, produces a detailed Information Systems design
+(BPMN, ERD, DFD, FURPS+, security, governance), and, if you want,
+builds the finished product and reviews it.
 
-**Ide → Wawancara → Design → Build → Review → Jadi**
+**Idea → Interview → Design → Build → Review → Done**
 
-## Prinsipnya / Principles
+## Principles
 
-- **Kamu yang pegang kendali.** Cakupan, kedalaman wawancara, izin tiap
-  fase, dan pilihan akhir semua tergantung kamu.
-- **AI dilarang halu.** AI boleh menawarkan pilihan, tapi wajib kasih
-  alasan, dan yang memilih tetap kamu. Usulan bukan keputusan.
-- **Materi dipilih yang relevan.** Aplikasi warung kecil tidak dipaksa
-  pakai TOGAF/COBIT; AI menjelaskan kenapa materi lain dilewati dan
-  bertanya apakah kamu mau tetap memakainya.
-- **Dokumen default PDF**, kecuali kamu minta format lain.
+- **You stay in control.** Scope, interview depth, approval at each
+  phase, and every final choice are up to you.
+- **No hallucinating.** The AI may offer options, but it must give
+  reasons, and you make the choice. A suggestion is not a decision.
+- **Only relevant material.** A small shop app is not forced into
+  TOGAF/COBIT; the AI explains why other material is skipped and asks
+  whether you still want it included.
+- **Documents default to PDF**, unless you ask for another format.
 
-## Cara Pakai / How to Use
+## How to Use
 
-Pasang `SKILL.md` ini ke AI kamu (upload, paste, atau jadikan custom
-skill), lalu ceritakan ide kasarmu. Contoh: "Aku mau bikin aplikasi
-kasir buat warung, tapi nggak tau mulai dari mana." AI akan
-mewawancaraimu bertahap, merangkum kebutuhan untuk kamu konfirmasi, baru
-merancang. Kamu memilih mau berhenti di rancangan atau lanjut sampai
-hasil jadi.
+Install `SKILL.md` into your AI (upload it, paste it, or save it as a
+custom skill), then tell it your raw idea. For example: "I want to
+build a cashier app for my small shop, but I don't know where to
+start." The AI interviews you step by step, summarizes your needs for
+your confirmation, and only then designs. You choose whether to stop
+at the design or continue to the finished product.
 
-## Skill Pendamping / Companion Skills
+## Companion Skills
 
-Skill ini bekerja paling bagus bareng skill spesialis:
+This skill works best alongside specialist skills:
 
-- Karpathy guidelines — perilaku AI saat coding/edit kode
-- Superpowers workflow — alur pengembangan (planning, TDD, debugging)
-- UI/UX design skill — tampilan dan pengalaman pengguna
-- Stop-slop — membuang pola tulisan AI dari dokumen
-- Humanizer Indonesia — dokumen Indonesia yang natural (hanya untuk user Indonesia; non-Indonesian users can skip this)
+- Karpathy guidelines — AI behavior while coding and editing code
+- Superpowers workflow — development flow (planning, TDD, debugging)
+- UI/UX design skill — interface and user experience
+- Stop-slop — removes AI writing patterns from documents
+- Humanizer Indonesia — natural Indonesian documents (only for
+  Indonesian users; everyone else can skip this)
 
-Belum terpasang? AI akan menyarankan memasangnya dulu. Menolak pun tidak
-apa-apa, skill ini tetap jalan.
+Not installed yet? The AI will suggest installing them first. Refusing
+is fine; this skill still works.
 
-## Isi Materi / What's Inside
+## What's Inside
 
-1. Manajemen Proses Bisnis (BPMN 2.0)
-2. Sistem dan Manajemen Basis Data (ERD, normalisasi)
-3. Analisis dan Perancangan Sistem (FURPS+, DFD, Use Case, UI)
-4. Rekayasa Perangkat Lunak (SDLC, MVC, pengujian)
-5. Fondasi Pengantar SI, Manajemen & Organisasi
-6. Arsitektur Enterprise (Zachman, TOGAF ADM)
-7. Keamanan Sistem Informasi
-8. SQL & Implementasi Basis Data
-9. Algoritma & Struktur Data
-10. Statistik & Probabilitas untuk Evaluasi
-11. Kecerdasan Artifisial
-12. Tata Kelola TI (COBIT 2019)
-13. Mode Wawancara Kebutuhan
+1. Business Process Management (BPMN 2.0)
+2. Database Systems and Management (ERD, normalization)
+3. Systems Analysis and Design (FURPS+, DFD, Use Case, UI)
+4. Software Engineering (SDLC, MVC, testing)
+5. Foundations of Information Systems, Management & Organization
+6. Enterprise Architecture (Zachman, TOGAF ADM)
+7. Information Systems Security
+8. SQL & Database Implementation
+9. Algorithms & Data Structures
+10. Statistics & Probability for Evaluation
+11. Artificial Intelligence
+12. IT Governance (COBIT 2019)
+13. Requirements Interview Mode
 
-Plus alur orkestrator, aturan anti-halu, dan format respons standar
-6 langkah di dalam `SKILL.md`.
+Plus the orchestrator workflow, anti-hallucination rules, and a
+6-step standard response format inside `SKILL.md`.
 
 ## Examples
 
 Soon.
 
-## Lisensi / License
+## License
 
-CC BY 4.0. Bebas dipakai dan dimodifikasi, termasuk komersial, asal
-mencantumkan atribusi ke Shafairunizar Neirabista Ekazura (ShapakID).
-Lisensi ini mencakup tulisan/rangkuman di repo ini; materi kuliah asli
-milik dosen/pemiliknya masing-masing dan tidak dilisensikan di sini.
-Lihat `LICENSE`.
+CC BY 4.0. Free to use and modify, including commercially, with
+attribution to Shafairunizar Neirabista Ekazura (ShapakID). This
+license covers the writing/summaries in this repo; the original course
+materials belong to their lecturers/owners and are not licensed here.
+See `LICENSE`.
