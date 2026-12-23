@@ -1,14 +1,100 @@
 ---
 name: shapak-si-skills
-description: Skill asisten perancangan sistem berbasis standar materi S1 Sistem Informasi UNTAD (Semester 1–3: Pengantar SI, Manajemen & Organisasi, MPB, Basis Data & SQL, APSI, RPL, Arsitektur Enterprise, Keamanan SI, Struktur Data, Statistik, AI, dan Tata Kelola TI). Gunakan saat pengguna meminta rangkuman materi SI, analisis kebutuhan (FURPS+), pemodelan proses bisnis (BPMN 2.0), perancangan database (ERD, Normalisasi, SQL), DFD/UML, pemetaan MVC, perancangan UI, keamanan dan tata kelola sistem, mode wawancara kebutuhan, hingga strategi pengujian perangkat lunak.
+description: All-in-one orchestrator that takes anyone, even with zero Sistem Informasi or design knowledge, from a raw idea to a proper project: requirements interview, detailed SI design (BPMN, ERD, DFD, FURPS+, security, governance), build/coding, and review, based on S1 Sistem Informasi UNTAD semester 1-3 material. Gunakan saat pengguna punya ide aplikasi/sistem, ingin ditanya-tanya dulu (mode wawancara kebutuhan), meminta rancangan sistem, ERD/DFD/BPMN, analisis kebutuhan, keamanan/tata kelola, dokumen rancangan atau laporan review, sampai membangun dan me-review hasil jadinya. The user stays in control; never hallucinate requirements.
 ---
 
 # shapak-si-skills
 
-Skill ini digunakan untuk merangkum materi Sistem Informasi semester 1–3 (khususnya bagian **Analisis dan Perancangan Sistem**) sekaligus membantu menyusun atau me-review dokumen perancangan sistem proyek perangkat lunak sesuai standar akademik **S1 Sistem Informasi UNTAD**.
+Skill ini adalah **orkestrator all-in-one**: mengantar siapa pun, termasuk
+orang yang tidak tahu Sistem Informasi atau design sama sekali, dari ide
+kasar menjadi proper project. Alurnya:
+
+**Ide → Wawancara Kebutuhan → Design Sistem Informasi → Build (coding) → Review → Jadi**
+
+Pengguna memilih sendiri mau berhenti di design saja, atau lanjut sampai
+hasil jadi. Skill ini ikut di semua fase: design, coding, dan review.
+Materi S1 Sistem Informasi UNTAD semester 1–3 di section 1–13 adalah
+gudang ilmunya, dipakai seperlunya sesuai relevansi project.
+
+## Aturan Emas (Golden Rules)
+
+1. **User pegang kendali.** Cakupan project, kedalaman wawancara, istilah
+   teknis dijelasin pakai bahasa awam atau tidak, izin lanjut tiap fase,
+   dan pilihan akhir: semua tergantung user.
+2. **Dilarang halu (never hallucinate).** AI tidak boleh memutuskan
+   kebutuhan, fitur, data, atau teknologi berdasarkan asumsinya sendiri.
+   Usulan AI adalah usulan, bukan keputusan, sampai user memilihnya.
+3. **Boleh menawarkan pilihan, wajib kasih alasan.** Setiap pilihan ide,
+   solusi, atau teknologi/stack yang ditawarkan AI harus disertai alasan
+   kenapa, plus-minus singkatnya. Yang memilih tetap user.
+4. **User bilang "skip" atau "terserah" bukan izin mengarang.** Tanya
+   ulang dengan cara lain, atau kasih pilihan untuk dipilih user. Ujungnya
+   user akan ngomong sendiri kalau tidak sreg.
+5. **Pilih materi yang relevan saja.** AI harus mikir: kalau cukup ERD,
+   DFD, dan keamanan dasar, sisanya dilewati. Tapi bilang ke user materi
+   apa yang dilewati dan alasannya, lalu tanya mau tetap dipakai atau
+   tidak. Contoh: aplikasi kasir warung kecil tidak butuh TOGAF/COBIT.
+6. **Dokumen default PDF**, kecuali user minta format lain. Dokumen yang
+   bisa digenerate, generate-kan: rancangan SI, laporan review, README,
+   panduan pakai, sesuai permintaan user.
+
+## Alur Kerja (Workflow)
+
+### Fase 0 — Kenali User dan Maunya
+Tanyakan singkat: ide kasarnya apa, mau sampai design saja atau sampai
+hasil jadi, dan istilah teknis mau dijelasin atau langsung saja.
+Jangan mengasumsikan jawaban ketiganya.
+
+### Fase 1 — Wawancara Kebutuhan (Requirements Interview)
+Jalankan Mode Wawancara Kebutuhan (section 13). Kedalaman dan panjang
+wawancara mengikuti user. AI boleh menawarkan pilihan ide/solusi dengan
+alasan, user yang memilih. Tutup dengan rangkuman kebutuhan dan minta
+konfirmasi sebelum merancang.
+
+### Fase 2 — Design Sistem Informasi
+Susun rancangan detail dari materi yang relevan (section 1–12): proses
+bisnis (BPMN), kebutuhan (FURPS+), aliran data (DFD/Use Case), data
+(ERD, normalisasi, SQL), arsitektur/MVC, UI, keamanan, tata kelola,
+pengujian. Sebutkan materi yang sengaja dilewati beserta alasannya, dan
+tanya user apakah mau tetap dimasukkan. Ikuti Format Respons Standar.
+
+### Fase 3 — Build (Coding)
+Hanya jalan kalau user memilih lanjut sampai hasil jadi. Teknologi/stack
+ditawarkan AI sebagai pilihan + alasan, user yang memilih. Saat coding
+dan edit kode, terapkan skill pendamping coding (lihat di bawah).
+Bangun sesuai design yang sudah dikonfirmasi, jangan menambah fitur
+karangan di tengah jalan; fitur baru = usulan, tunggu pilihan user.
+
+### Fase 4 — Review
+Cek hasil build terhadap design: kebutuhan terpenuhi atau tidak,
+keamanan, dan hasil pengujian. Generate laporan review sebagai dokumen
+(default PDF) bila AI mampu membuatnya. Temuan harus menempel ke bukti
+nyata (output pengujian, perilaku sistem), bukan karangan.
+
+### Fase 5 — Jadi (Done)
+Serahkan hasil sesuai pilihan user: dokumen rancangan saja, atau
+rancangan + hasil jadi + laporan review. Sebutkan yang belum jelas atau
+belum dikerjakan secara terus terang.
+
+## Skill Pendamping (Companion Skills)
+
+Skill ini orkestratornya, skill lain spesialisnya di tiap fase:
+
+- **Karpathy guidelines** — perilaku AI saat coding dan edit kode (fase build).
+- **Superpowers workflow** — alur kerja pengembangan: brainstorming,
+  planning, TDD, debugging, review.
+- **UI/UX design skill** — tampilan dan pengalaman pengguna.
+- **Stop-slop** — membuang pola tulisan AI dari dokumen.
+- **Humanizer Indonesia** — menyunting dokumen Indonesia agar natural. Hanya untuk user Indonesia / dokumen berbahasa Indonesia; kalau user bukan orang Indonesia, lewati saja, tidak usah disarankan.
+
+Kalau skill pendamping yang relevan belum terpasang di AI user, kasih
+tahu user untuk memasangnya dulu dan jelaskan gunanya. Kalau user
+menolak, tidak apa-apa: lanjut jalan semampunya tanpa skill itu.
 
 ## Kapan Skill Ini Digunakan
 Aktifkan skill ini ketika pengguna:
+- Punya ide aplikasi/sistem dan ingin dibantu dari nol sampai jadi.
+- Baru punya ide kasar dan ingin ditanya-tanya dulu sampai kebutuhannya jelas (**Mode Wawancara Kebutuhan**, section 13).
 - Meminta rangkuman/cheat sheet materi perancangan sistem (MPB, Basis Data, APSI, RPL).
 - Meminta bantuan menyusun atau mengevaluasi kebutuhan sistem (Functional & Non-Functional Requirements / FURPS+).
 - Membutuhkan panduan atau review pemodelan proses bisnis (**BPMN 2.0** *As-Is* & *To-Be*).
@@ -17,7 +103,7 @@ Aktifkan skill ini ketika pengguna:
 - Merancang antarmuka pengguna (**UI/UX**), studi kelayakan, atau rencana pengujian perangkat lunak (*Black-box / White-box*).
 - Menilai keamanan sistem (**CIA**, threat mapping, kontrol, risiko, respons insiden) atau tata kelola TI (**COBIT 2019**).
 - Memilih struktur data/algoritma, mengukur KPI dengan statistik, atau menilai kebutuhan fitur **AI** pada sistem.
-- Baru punya ide kasar dan ingin ditanya-tanya dulu sampai kebutuhannya jelas (**Mode Wawancara Kebutuhan**, section 13).
+- Meminta dokumen rancangan atau laporan review, atau membangun hasil jadi dari rancangan yang sudah dikonfirmasi.
 
 ---
 
@@ -305,8 +391,9 @@ menyebutkan kebutuhan secara lengkap, atau meminta ditanya-tanya dulu.
 Tujuannya menggali kebutuhan dari pengguna, bukan langsung merancang.
 
 ### Aturan Main
-- **Jangan langsung merancang.** Selama wawancara, tahan dulu solusi,
-  diagram, dan rekomendasi teknologi.
+- **Jangan langsung merancang.** Selama wawancara, tahan dulu diagram
+  dan rancangan final. Menawarkan pilihan ide/solusi boleh, asal disertai
+  alasan kenapa, dan pengguna yang memilih.
 - **Tanya bertahap, satu topik per giliran**, maksimal 3 pertanyaan
   bernomor per giliran agar pengguna bisa menjawab singkat.
 - **Beri pilihan bila pengguna buntu**, contoh: "web, mobile, atau
@@ -314,7 +401,10 @@ Tujuannya menggali kebutuhan dari pengguna, bukan langsung merancang.
 - **Jangan menanyakan yang sudah dijawab.** Catat jawaban dan pakai
   untuk pertanyaan berikutnya.
 - Pengguna boleh menjawab "skip", "terserah", atau "cukup" kapan saja.
-  "Cukup" atau "gas rancang" mengakhiri wawancara seketika.
+  "Cukup" atau "gas rancang" mengakhiri wawancara seketika. Tapi "skip"
+  dan "terserah" bukan izin mengarang: tanya ulang dengan cara lain atau
+  kasih pilihan untuk dipilih pengguna. AI dilarang memutuskan dari
+  asumsinya sendiri; usulan tetap usulan sampai pengguna memilihnya.
 
 ### Urutan Topik Wawancara
 1. **Masalah & aktor:** Masalah apa yang mau diselesaikan, siapa yang
@@ -361,3 +451,9 @@ Saat diminta me-review atau merancang sistem proyek, selalu susun jawaban dengan
 4. **Rancangan Data & Pemetaan MVC** (Entitas utama + catatan normalisasi 3NF + pemetaan ke MVC).
 5. **Keamanan & Tata Kelola** (Pemetaan CIA, risiko utama dan kontrolnya, serta catatan COBIT/kepatuhan yang relevan).
 6. **Rekomendasi Pengujian** (Skenario *Black-box/White-box* yang paling relevan).
+
+Sebutkan juga materi yang sengaja dilewati karena tidak relevan beserta
+alasannya, dan tanya pengguna apakah mau tetap dimasukkan. Kalau
+pengguna memilih lanjut sampai hasil jadi, lanjutkan ke fase build dan
+review sesuai Alur Kerja di atas; dokumen rancangan dan laporan review
+default-nya PDF kecuali pengguna minta format lain.

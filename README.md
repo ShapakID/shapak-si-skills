@@ -1,43 +1,76 @@
 # shapak-si-skills
 
-Skill asisten perancangan sistem berbasis standar materi S1 Sistem Informasi UNTAD semester 1–3.
+**From a raw idea to a proper project, even if you know nothing about
+Sistem Informasi (Information Systems) or design.**
 
-## Isi
+Skill asisten all-in-one berbasis materi S1 Sistem Informasi UNTAD
+semester 1–3. Skill ini jadi orkestratornya: AI mewawancarai kebutuhanmu,
+menyusun rancangan Sistem Informasi yang detail (BPMN, ERD, DFD, FURPS+,
+keamanan, tata kelola), lalu kalau kamu mau, lanjut membangun hasil
+jadinya dan me-review-nya.
 
-- **Manajemen Proses Bisnis (MPB)** — siklus BPM, BPMN 2.0 As-Is/To-Be, root cause analysis, KPI SMART
-- **Basis Data** — ERD konseptual/logis/fisik, normalisasi 1NF–3NF
-- **Analisis dan Perancangan Sistem (APSI)** — FURPS+, DFD, Use Case Diagram, Enterprise Architecture, prinsip UI/UX
-- **Rekayasa Perangkat Lunak (RPL)** — SDLC, studi kelayakan, pemetaan MVC, pengujian, maintenance
-- **Fondasi SI & Manajemen Organisasi** — data/informasi/pengetahuan, IT Balanced Scorecard
-- **Arsitektur Enterprise** — Zachman Framework, TOGAF ADM fase A–D
-- **Keamanan Sistem Informasi** — CIA, threat mapping, kontrol, manajemen risiko, respons insiden
-- **SQL** — DDL/DML/DCL/TCL, indexing, parameterized query
-- **Algoritma & Struktur Data** — stack, queue, tree, graph, sorting/searching, logika diskrit
-- **Statistik & Probabilitas** — deskriptif, dispersi, Teorema Bayes untuk KPI dan evaluasi
-- **Kecerdasan Artifisial** — BFS/DFS/Dijkstra/A*, Naive Bayes, K-Means, ANN/CNN
-- **Tata Kelola TI** — COBIT 2019 lima domain, capability level, gap analysis
-- **Mode Wawancara Kebutuhan** — AI menanya bertahap dari ide kasar, lalu merangkum kebutuhan untuk dikonfirmasi sebelum merancang
+**Ide → Wawancara → Design → Build → Review → Jadi**
 
-## Cara pakai
+## Prinsipnya / Principles
 
-Pakai `SKILL.md` sebagai skill untuk asisten AI. Skill aktif saat meminta rangkuman materi SI, analisis kebutuhan, pemodelan proses bisnis, perancangan database, DFD/UML, pemetaan MVC, perancangan UI, keamanan dan tata kelola sistem, strategi pengujian, atau saat pengguna baru punya ide kasar dan ingin ditanya-tanya dulu sampai kebutuhannya jelas.
+- **Kamu yang pegang kendali.** Cakupan, kedalaman wawancara, izin tiap
+  fase, dan pilihan akhir semua tergantung kamu.
+- **AI dilarang halu.** AI boleh menawarkan pilihan, tapi wajib kasih
+  alasan, dan yang memilih tetap kamu. Usulan bukan keputusan.
+- **Materi dipilih yang relevan.** Aplikasi warung kecil tidak dipaksa
+  pakai TOGAF/COBIT; AI menjelaskan kenapa materi lain dilewati dan
+  bertanya apakah kamu mau tetap memakainya.
+- **Dokumen default PDF**, kecuali kamu minta format lain.
 
-Format respons standar untuk review/rancangan sistem:
+## Cara Pakai / How to Use
 
-1. Ringkasan Konteks & Aktor
-2. Kebutuhan Sistem (FURPS+)
-3. Alur & Pemodelan
-4. Rancangan Data & Pemetaan MVC
-5. Keamanan & Tata Kelola
-6. Rekomendasi Pengujian
+Pasang `SKILL.md` ini ke AI kamu (upload, paste, atau jadikan custom
+skill), lalu ceritakan ide kasarmu. Contoh: "Aku mau bikin aplikasi
+kasir buat warung, tapi nggak tau mulai dari mana." AI akan
+mewawancaraimu bertahap, merangkum kebutuhan untuk kamu konfirmasi, baru
+merancang. Kamu memilih mau berhenti di rancangan atau lanjut sampai
+hasil jadi.
 
-## Lisensi
+## Skill Pendamping / Companion Skills
 
-[CC BY 4.0](LICENSE) — bebas dipakai dan diubah, termasuk untuk komersial,
-asalkan mencantumkan atribusi kepada Shafairunizar Neirabista Ekazura
-(ShapakID).
+Skill ini bekerja paling bagus bareng skill spesialis:
 
-Skill ini adalah ringkasan pribadi dari materi kuliah S1 Sistem Informasi
-UNTAD semester 1–3. Lisensi berlaku untuk tulisan dan ringkasan penulis;
-materi kuliah asli tetap milik pemilik haknya masing-masing.
+- Karpathy guidelines — perilaku AI saat coding/edit kode
+- Superpowers workflow — alur pengembangan (planning, TDD, debugging)
+- UI/UX design skill — tampilan dan pengalaman pengguna
+- Stop-slop — membuang pola tulisan AI dari dokumen
+- Humanizer Indonesia — dokumen Indonesia yang natural (hanya untuk user Indonesia; non-Indonesian users can skip this)
 
+Belum terpasang? AI akan menyarankan memasangnya dulu. Menolak pun tidak
+apa-apa, skill ini tetap jalan.
+
+## Isi Materi / What's Inside
+
+1. Manajemen Proses Bisnis (BPMN 2.0)
+2. Sistem dan Manajemen Basis Data (ERD, normalisasi)
+3. Analisis dan Perancangan Sistem (FURPS+, DFD, Use Case, UI)
+4. Rekayasa Perangkat Lunak (SDLC, MVC, pengujian)
+5. Fondasi Pengantar SI, Manajemen & Organisasi
+6. Arsitektur Enterprise (Zachman, TOGAF ADM)
+7. Keamanan Sistem Informasi
+8. SQL & Implementasi Basis Data
+9. Algoritma & Struktur Data
+10. Statistik & Probabilitas untuk Evaluasi
+11. Kecerdasan Artifisial
+12. Tata Kelola TI (COBIT 2019)
+13. Mode Wawancara Kebutuhan
+
+Plus alur orkestrator, aturan anti-halu, dan format respons standar
+6 langkah di dalam `SKILL.md`.
+
+## Examples
+
+Soon.
+
+## Lisensi / License
+
+CC BY 4.0. Bebas dipakai dan dimodifikasi, termasuk komersial, asal
+mencantumkan atribusi ke Shafairunizar Neirabista Ekazura (ShapakID).
+Lisensi ini mencakup tulisan/rangkuman di repo ini; materi kuliah asli
+milik dosen/pemiliknya masing-masing dan tidak dilisensikan di sini.
+Lihat `LICENSE`.
