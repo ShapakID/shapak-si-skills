@@ -26,8 +26,10 @@ membangun hasil jadinya dan me-review-nya.
 
 ## Cara Pakai
 
-Pasang `SKILL.md` ini ke AI kamu (upload, paste, atau jadikan custom
-skill), lalu ceritakan ide kasarmu. Contoh: "Aku mau bikin aplikasi
+Pasang seluruh folder skill ini (`SKILL.md` plus `references/`) ke AI
+kamu sebagai custom skill, lalu ceritakan ide kasarmu. `SKILL.md`
+adalah orkestrator ringkasnya; materi detail (section 1–12) ada di
+`references/` dan AI hanya membaca file yang relevan dengan proyekmu. Contoh: "Aku mau bikin aplikasi
 kasir buat warung, tapi nggak tau mulai dari mana." AI akan
 mewawancaraimu bertahap, merangkum kebutuhan untuk kamu konfirmasi,
 baru merancang. Kamu memilih mau berhenti di rancangan atau lanjut

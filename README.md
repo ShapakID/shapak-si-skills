@@ -27,8 +27,10 @@ builds the finished product and reviews it.
 
 ## How to Use
 
-Install `SKILL.md` into your AI (upload it, paste it, or save it as a
-custom skill), then tell it your raw idea. For example: "I want to
+Install the whole skill folder (`SKILL.md` plus `references/`) into
+your AI as a custom skill, then tell it your raw idea. `SKILL.md` is
+the lean orchestrator; the detailed material (sections 1–12) lives in
+`references/` and the AI reads only the files relevant to your project. For example: "I want to
 build a cashier app for my small shop, but I don't know where to
 start." The AI interviews you step by step, summarizes your needs for
 your confirmation, and only then designs. You choose whether to stop
