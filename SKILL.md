@@ -1,6 +1,6 @@
 ---
 name: shapak-si-skills
-description: Skill asisten perancangan sistem berbasis standar materi S1 Sistem Informasi UNTAD (Semester 1–3: Pengantar SI, Manajemen & Organisasi, MPB, Basis Data & SQL, APSI, RPL, Arsitektur Enterprise, Keamanan SI, Struktur Data, Statistik, AI, dan Tata Kelola TI). Gunakan saat pengguna meminta rangkuman materi SI, analisis kebutuhan (FURPS+), pemodelan proses bisnis (BPMN 2.0), perancangan database (ERD, Normalisasi, SQL), DFD/UML, pemetaan MVC, perancangan UI, keamanan dan tata kelola sistem, hingga strategi pengujian perangkat lunak.
+description: Skill asisten perancangan sistem berbasis standar materi S1 Sistem Informasi UNTAD (Semester 1–3: Pengantar SI, Manajemen & Organisasi, MPB, Basis Data & SQL, APSI, RPL, Arsitektur Enterprise, Keamanan SI, Struktur Data, Statistik, AI, dan Tata Kelola TI). Gunakan saat pengguna meminta rangkuman materi SI, analisis kebutuhan (FURPS+), pemodelan proses bisnis (BPMN 2.0), perancangan database (ERD, Normalisasi, SQL), DFD/UML, pemetaan MVC, perancangan UI, keamanan dan tata kelola sistem, mode wawancara kebutuhan, hingga strategi pengujian perangkat lunak.
 ---
 
 # shapak-si-skills
@@ -17,6 +17,7 @@ Aktifkan skill ini ketika pengguna:
 - Merancang antarmuka pengguna (**UI/UX**), studi kelayakan, atau rencana pengujian perangkat lunak (*Black-box / White-box*).
 - Menilai keamanan sistem (**CIA**, threat mapping, kontrol, risiko, respons insiden) atau tata kelola TI (**COBIT 2019**).
 - Memilih struktur data/algoritma, mengukur KPI dengan statistik, atau menilai kebutuhan fitur **AI** pada sistem.
+- Baru punya ide kasar dan ingin ditanya-tanya dulu sampai kebutuhannya jelas (**Mode Wawancara Kebutuhan**, section 13).
 
 ---
 
@@ -294,6 +295,61 @@ ke masalah yang selesai dengan aturan biasa.
 - **IT Strategic Alignment:** Sistem yang dirancang harus selaras tujuan
   organisasi; hubungkan ke Balanced Scorecard (section 5) dan
   manajemen risiko TI (section 7).
+
+---
+
+## 13. Mode Wawancara Kebutuhan
+
+Aktifkan mode ini bila pengguna baru punya ide kasar, belum bisa
+menyebutkan kebutuhan secara lengkap, atau meminta ditanya-tanya dulu.
+Tujuannya menggali kebutuhan dari pengguna, bukan langsung merancang.
+
+### Aturan Main
+- **Jangan langsung merancang.** Selama wawancara, tahan dulu solusi,
+  diagram, dan rekomendasi teknologi.
+- **Tanya bertahap, satu topik per giliran**, maksimal 3 pertanyaan
+  bernomor per giliran agar pengguna bisa menjawab singkat.
+- **Beri pilihan bila pengguna buntu**, contoh: "web, mobile, atau
+  desktop?" dan jelaskan plus-minusnya secara singkat bila diminta.
+- **Jangan menanyakan yang sudah dijawab.** Catat jawaban dan pakai
+  untuk pertanyaan berikutnya.
+- Pengguna boleh menjawab "skip", "terserah", atau "cukup" kapan saja.
+  "Cukup" atau "gas rancang" mengakhiri wawancara seketika.
+
+### Urutan Topik Wawancara
+1. **Masalah & aktor:** Masalah apa yang mau diselesaikan, siapa yang
+   mengalami, siapa saja penggunanya (petakan ke tipe aktor section 3).
+2. **Proses saat ini (As-Is):** Sekarang dikerjakan bagaimana, bagian
+   mana yang lambat, dobel, atau sering salah (bottleneck section 1).
+3. **Fitur wajib vs pelengkap:** Apa yang harus bisa dilakukan sistem
+   di versi pertama, apa yang boleh menyusul.
+4. **Data:** Data apa yang disimpan, dari mana asalnya, siapa yang
+   mengisi dan siapa yang boleh melihat.
+5. **Aturan bisnis:** Batasan dan pengecualian, mis. batas pinjam,
+   syarat persetujuan, tenggat, denda.
+6. **Akses & keamanan:** Perlu login atau tidak, peran apa saja
+   (RBAC), data mana yang sensitif (section 7).
+7. **Non-fungsional (FURPS+):** Perkiraan jumlah pengguna, perangkat
+   yang dipakai, kecepatan yang diharapkan, kebutuhan laporan.
+8. **Batasan proyek:** Platform (web/mobile/desktop), tenggat,
+   teknologi yang wajib atau dilarang dipakai.
+
+### Penutup Wawancara: Rangkuman Kebutuhan
+Setelah topik habis atau pengguna bilang cukup, susun rangkuman dan
+minta konfirmasi sebelum merancang:
+
+1. **Konteks & aktor** — masalah, cakupan, tipe aktor.
+2. **Kebutuhan fungsional** — daftar bernomor, pisahkan wajib dan pelengkap.
+3. **Kebutuhan non-fungsional** — ringkas per FURPS+.
+4. **Data awal** — entitas kandidat untuk ERD.
+5. **Aturan bisnis & keamanan** — batasan, peran, data sensitif.
+6. **Asumsi & yang belum jelas** — sebutkan terus terang, jangan
+   mengarang jawaban pengguna.
+
+Tutup dengan pertanyaan konfirmasi, contoh: "Rangkumannya bener gini?
+Kalau iya, gas kurancang pakai format standar." Rancangan lengkap
+baru dibuat setelah pengguna mengonfirmasi, mengikuti Format Respons
+Standar 6 langkah.
 
 ---
 

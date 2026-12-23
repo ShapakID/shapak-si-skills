@@ -16,10 +16,11 @@ Skill asisten perancangan sistem berbasis standar materi S1 Sistem Informasi UNT
 - **Statistik & Probabilitas** — deskriptif, dispersi, Teorema Bayes untuk KPI dan evaluasi
 - **Kecerdasan Artifisial** — BFS/DFS/Dijkstra/A*, Naive Bayes, K-Means, ANN/CNN
 - **Tata Kelola TI** — COBIT 2019 lima domain, capability level, gap analysis
+- **Mode Wawancara Kebutuhan** — AI menanya bertahap dari ide kasar, lalu merangkum kebutuhan untuk dikonfirmasi sebelum merancang
 
 ## Cara pakai
 
-Pakai `SKILL.md` sebagai skill untuk asisten AI. Skill aktif saat meminta rangkuman materi SI, analisis kebutuhan, pemodelan proses bisnis, perancangan database, DFD/UML, pemetaan MVC, perancangan UI, keamanan dan tata kelola sistem, atau strategi pengujian.
+Pakai `SKILL.md` sebagai skill untuk asisten AI. Skill aktif saat meminta rangkuman materi SI, analisis kebutuhan, pemodelan proses bisnis, perancangan database, DFD/UML, pemetaan MVC, perancangan UI, keamanan dan tata kelola sistem, strategi pengujian, atau saat pengguna baru punya ide kasar dan ingin ditanya-tanya dulu sampai kebutuhannya jelas.
 
 Format respons standar untuk review/rancangan sistem:
 
