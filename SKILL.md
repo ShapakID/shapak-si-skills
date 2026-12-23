@@ -1,6 +1,6 @@
 ---
 name: shapak-si-skills
-description: All-in-one orchestrator that takes anyone, even with zero Sistem Informasi or design knowledge, from a raw idea to a proper project: requirements interview, detailed SI design (BPMN, ERD, DFD, FURPS+, security, governance), build/coding, and review, based on S1 Sistem Informasi UNTAD semester 1-3 material. Gunakan saat pengguna punya ide aplikasi/sistem, ingin ditanya-tanya dulu (mode wawancara kebutuhan), meminta rancangan sistem, ERD/DFD/BPMN, analisis kebutuhan, keamanan/tata kelola, dokumen rancangan atau laporan review, sampai membangun dan me-review hasil jadinya. The user stays in control; never hallucinate requirements.
+description: "All-in-one orchestrator that takes anyone, even with zero Sistem Informasi or design knowledge, from a raw idea to a proper project: requirements interview, detailed SI design (BPMN, ERD, DFD, FURPS+, security, governance), build/coding, and review, based on S1 Sistem Informasi UNTAD semester 1-3 material. Gunakan saat pengguna punya ide aplikasi/sistem, ingin ditanya-tanya dulu (mode wawancara kebutuhan), meminta rancangan sistem, ERD/DFD/BPMN, analisis kebutuhan, keamanan/tata kelola, dokumen rancangan atau laporan review, sampai membangun dan me-review hasil jadinya. The user stays in control; never hallucinate requirements."
 ---
 
 # shapak-si-skills
